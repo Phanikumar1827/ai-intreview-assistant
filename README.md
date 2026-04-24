@@ -79,7 +79,7 @@ ai-interview-agent/
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/VemireddyBhavana/ai-interview-agent.git
+git clone https://github.com/Phanikumar1827/ai-intreview-assistant.git
 cd ai-interview-agent
 ```
 
@@ -152,6 +152,6 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ---
 
 ## 👨‍💻 Developed By
-**Vemireddy Bhavana**
+**PhaniKumar**
 
-If you like this project, give it a ⭐ on [GitHub](https://github.com/VemireddyBhavana/ai-interview-agent)!
+If you like this project, give it a ⭐ on [GitHub] (https://github.com/Phanikumar1827/ai-intreview-assistant.git)
